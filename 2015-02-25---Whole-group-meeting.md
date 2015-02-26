@@ -11,3 +11,5 @@ Before giving up on GMAP, we tried mapping the transcript to the built data base
 It took me some time to read on how to build an index from TopHat. (It actually has to come from bowtie) I wrote the script for building the index, but it took more than the 2h threshold I have set. Given this scenario I suggested that we asked for help from Dr. Arvestad.
 
 I also built a script to look at the reads. I did that for the raw reads. When I got back to the lab, Hanna and Mark told me the file didn't contain any sequences. Then, I wrote another script for the filtered reads. Later that day, at home I looked at the files and they in fact contain the reads, one has to skip the headers to read the entries.
+
+We haven't assigned individual responsabilities, but there are some milestones we should reach. Week 1: map the transcripts, select contigs and reads; Week 2: extend contigs with SPADES and compare with the base case; Week 3: assess heterozigosity and characterize flanking sequences.
