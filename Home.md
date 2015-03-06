@@ -1,1 +1,14 @@
-Welcome to the diploid-aware-assembly wiki!
+Project Journal
+
+Entries from last to first:
+
+[2015-03-06](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015---03---06---Contig-Selection)
+
+[2015-03-03](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015---03---03---Mapping-Transcripts)
+
+[2015-02-26](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-02-26---Working-from-home)
+
+[2015-02-25](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-02-25---Whole-group-meeting)
+
+[2015-02-19](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-02-19---Project-Kick-off)
+
