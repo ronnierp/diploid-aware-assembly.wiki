@@ -13,3 +13,7 @@ The sorting of contigs by the density of mapped transcripts to a given contig is
 The total amount of contigs that contain transcripts is equal to 8626. (`grep '^@' -v alignment.sorted.sam | awk ' >= 40' | cut -f3 | sort | uniq -c | sort -nr -k1 | wc -l`)
 
 Contigs that contain 2 transcripts totals 296 (`grep '^@' -v alignment.sorted.sam | awk ' >= 40' | cut -f3 | sort | uniq -c | sort -nr -k1 | awk ' == 2' | wc -l`), 3 transcripts are 27 and 4 transcripts or more are 9.
+
+The contig accession on the sam file contains an underscore instead of a colon. Its replacement can be made by
+`grep '^@' -v /proj/g2015009/diploid_aware/results/2015-03-03/alignment/alignment.sorted.sam | awk ' >= 40' | cut -f3 | sort | uniq -c | sort -nr -k1 | awk ' >= 4' | awk '{ print }' | tr '_' ':'`
+This should give the list of contigs that have at least 4 transcripts mapped to it, without the number and with the underscore replaced by the colon.
