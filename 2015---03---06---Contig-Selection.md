@@ -21,3 +21,26 @@ This should give the list of contigs that have at least 4 transcripts mapped to 
 The sorting of contigs with no mapped transcripts was done by:
 `grep '^@' -v /proj/g2015009/diploid_aware/results/2015-03-03/alignment/alignment.sorted.sam | awk ' == 0' | cut -f3 | sort | uniq | sed -e '1d' | head -n 9 | tr '_' ':'`
 9 contigs were chosen to compare the performance of spades with and without known conserved regions.
+
+The script to select reads from the chosen contigs is as follows:
+module add bioinfo-tools
+module add samtools
+
+``cd /proj/g2015009/diploid_aware/results/2015-03-06/reads``
+
+``samtools index /proj/b2010042/nobackup/fabian_data/diploid/650b/PabiesD.650bPE_filtered.bam``
+
+``for CONTIG_A in `grep '^@' -v /proj/g2015009/diploid_aware/results/2015-03-03/alignment/alignment.sorted.sam | awk ' >= 40' | cut -f3 | sort | uniq -c | sort -nr -k1 |$``
+
+        ``samtools view /proj/b2010042/nobackup/fabian_data/diploid/650b/PabiesD.650bPE_filtered.bam | grep $CONTIG_A > $CONTIG_A.reads650.filtered.fasta``
+
+``done``
+
+``for CONTIG_B in `grep '^@' -v /proj/g2015009/diploid_aware/results/2015-03-03/alignment/alignment.sorted.sam | awk ' == 0' | cut -f3 | sort | uniq | sed -e '1d' | head$``
+
+        ``samtools view /proj/b2010042/nobackup/fabian_data/diploid/650b/PabiesD.650bPE_filtered.bam | grep $CONTIG_B > $CONTIG_B.reads650.filtered.fasta``
+
+``done``
+
+This yielded no results as the accession on the BAM file doesn't contain the letter "c" before the contig number.
+A correction was made by introducing the cut command to the pipeline (`cut -c2-`)
