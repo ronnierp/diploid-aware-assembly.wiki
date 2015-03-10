@@ -2,6 +2,14 @@ Project Journal
 
 Entries from last to first:
 
+[2015-03-10](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-10)
+
+[2015-03-09](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-09)
+
+[2015-03-08](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-08)
+
+[2015-03-07](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-07)
+
 [2015-03-06](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015---03---06---Contig-Selection)
 
 [2015-03-03](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015---03---03---Mapping-Transcripts)
