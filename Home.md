@@ -2,6 +2,8 @@ Project Journal
 
 Entries from last to first:
 
+[Course Evaluation Entry](https://github.com/ronnierp/diploid-aware-assembly/wiki/Course-Evaluation)
+
 [2015-03-20](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-20)
 
 [2015-03-19](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-19)
