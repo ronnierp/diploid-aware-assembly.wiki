@@ -2,6 +2,8 @@ Project Journal
 
 Entries from last to first:
 
+[2015-03-20](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-20)
+
 [2015-03-19](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-19)
 
 [2015-03-18](https://github.com/ronnierp/diploid-aware-assembly/wiki/2015-03-18)
